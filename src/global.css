@@ -1,0 +1,58 @@
+html, body {
+  height: 100%;
+}
+
+body {
+  margin: 0;
+  background: #ffffff;
+  color: #0f172a;
+  font-family: "Cairo", sans-serif;
+}
+
+.rtl-text {
+  direction: rtl;
+  text-align: right;
+}
+
+.gw-swiper .swiper-pagination-bullet {
+  width: 10px;
+  height: 10px;
+  border-radius: 999px;
+  background: rgba(15, 118, 110, 0.35);
+  opacity: 1;
+  transition: transform 250ms ease, background 250ms ease;
+}
+
+.gw-swiper .swiper-pagination-bullet-active {
+  background: #22c55e;
+  transform: scale(1.25);
+}
+
+/* Hero swiper — pagination sits above fold edge */
+.hero-swiper .swiper-pagination {
+  bottom: 28px;
+}
+
+.hero-swiper .swiper-pagination-bullet {
+  width: 10px;
+  height: 10px;
+  background: rgba(255,255,255,0.45);
+  opacity: 1;
+  transition: transform 250ms ease, background 250ms ease, width 250ms ease;
+}
+
+.hero-swiper .swiper-pagination-bullet-active {
+  background: #2cd18a;
+  width: 28px;
+  border-radius: 999px;
+  transform: none;
+}
+
+/* Testimonials home navigation — ensure arrows visible */
+.testimonials-home-prev.swiper-button-disabled,
+.testimonials-home-next.swiper-button-disabled {
+  opacity: 0.35;
+  pointer-events: none;
+}
+
+

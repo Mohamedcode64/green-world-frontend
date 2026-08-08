@@ -1,0 +1,215 @@
+import heroBg from '../assets/images/Contactus/pannr contact us .png'
+import cardContactImage from '../assets/images/Contactus/card contact us .png'
+
+export const contactPageConfig = {
+  ar: {
+    hero: {
+      title: 'اتصل بنا',
+      breadcrumb: {
+        homeText: 'الرئيسية',
+        currentText: 'اتصل بنا',
+        homeLink: '/',
+      },
+      backgroundImage: heroBg,
+    },
+    locations: {
+      title: 'الفروع المعتمدة العالمية',
+      items: [
+        {
+          image: cardContactImage,
+          country: 'المقر الرئيسي / الصين',
+          address: 'رقم 123، الطريق الحادي عشر الغربي، منطقة التجارة الحرة، تيانجين، الصين، 300308',
+          phone: '0086-4006510080',
+          email: 'world@world-food.com',
+          addressLabel: 'العنوان',
+          phoneLabel: 'الخط الساخن / الهاتف',
+          emailLabel: 'البريد الإلكتروني',
+        },
+        {
+          image: cardContactImage,
+          country: 'فرع مصر',
+          address: 'شارع الأنصار، مبنى رقم 53 الدقي، الجيزة، القاهرة، مصر',
+          phone: '00202-33388970',
+          email: 'world@world-food.com',
+          addressLabel: 'العنوان',
+          phoneLabel: 'الهاتف',
+          emailLabel: 'البريد الإلكتروني',
+        },
+        {
+          image: cardContactImage,
+          country: 'المقر الإقليمي بجنوب أفريقيا',
+          address: 'الطابق الثاني، سانت ديفيد بليس، بارك تاون، جوهانسبرغ',
+          phone: '0027-114842289',
+          email: 'greenworld.africa@yahoo.com',
+          addressLabel: 'العنوان',
+          phoneLabel: 'الهاتف',
+          emailLabel: 'البريد الإلكتروني',
+        },
+        {
+          image: cardContactImage,
+          country: 'فرع إندونيسيا',
+          address: 'JL. DR. Muwardi 2 No. 9B-9C, Grogol, Jakarta Barat 11450',
+          phone: '0062-021-29512199',
+          email: 'greenworld_indonesia@world-food.com',
+          addressLabel: 'العنوان',
+          phoneLabel: 'الهاتف',
+          emailLabel: 'البريد الإلكتروني',
+        },
+        {
+          image: cardContactImage,
+          country: 'فرع لاهور بباكستان',
+          address: 'منزل 68-A، بلوك C، قالبيرب III، لاهور، باكستان',
+          phone: '0092-4235772213',
+          email: 'greenworld_pakistan@world-food.com',
+          addressLabel: 'العنوان',
+          phoneLabel: 'الهاتف',
+          emailLabel: 'البريد الإلكتروني',
+        },
+        {
+          image: cardContactImage,
+          country: 'فرع كندا',
+          address: '250 طريق كونسيومرز، الوحدة 213، نورث يورك، كندا',
+          phone: '(416)696-9858',
+          email: 'greenworld_canada@world-food.com',
+          addressLabel: 'العنوان',
+          phoneLabel: 'الهاتف',
+          emailLabel: 'البريد الإلكتروني',
+        },
+        {
+          image: cardContactImage,
+          country: 'فرع لاغوس بنيجيريا',
+          address: 'الرقم 6B شارع أديمو ألاكيجا، جي آر إيه، إيكيجا، لاغوس',
+          phone: '00234 9039385063',
+          email: 'greenworld_lagos@world-food.com',
+          addressLabel: 'العنوان',
+          phoneLabel: 'الهاتف',
+          emailLabel: 'البريد الإلكتروني',
+        }
+      ]
+    },
+    formSection: {
+      subtitle: 'تواصل معنا',
+      title: 'يسعدنا تواصلكم',
+      map: {
+        embedUrl: 'https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d11354.238910013898!2d117.200983!3d39.122125!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x35eeecccba5b8b9%3A0x6bbaefb5b5c90!2sTianjin%2C%20China!5e0!3m2!1sen!2sus!4v1!5m2!1sen!2sus',
+        title: 'Map',
+      },
+      form: {
+        ariaLabel: 'Contact form',
+        fields: [
+          { name: 'name', label: 'الاسم', placeholder: 'الاسم', type: 'text', row: 1, colSpan: 2 },
+          { name: 'email', label: 'البريد الإلكتروني', placeholder: 'البريد الإلكتروني', type: 'email', row: 2, colSpan: 1 },
+          { name: 'subject', label: 'الموضوع', placeholder: 'الموضوع', type: 'text', row: 2, colSpan: 1 },
+          { name: 'phone', label: 'رقم الهاتف', placeholder: 'رقم الهاتف', type: 'tel', row: 3, colSpan: 2 },
+          { name: 'message', label: 'الرسالة', placeholder: 'اكتب رسالتك هنا...', type: 'textarea', row: 4, colSpan: 2 },
+        ],
+        buttonText: 'إرسال الرسالة',
+      },
+    },
+  },
+  en: {
+    hero: {
+      title: 'Contact Us',
+      breadcrumb: {
+        homeText: 'Home',
+        currentText: 'Contact Us',
+        homeLink: '/',
+      },
+      backgroundImage: heroBg,
+    },
+    locations: {
+      title: 'Global Locations',
+      items: [
+        {
+          image: cardContactImage,
+          country: 'China HQ / National Service',
+          address: 'No. 123, West 11th Road, Free Trade Zone (Airport Economic Area), Tianjin, China, 300308',
+          phone: '0086-4006510080',
+          email: 'world@world-food.com',
+          addressLabel: 'Address',
+          phoneLabel: 'Hotline / Phone',
+          emailLabel: 'Email',
+        },
+        {
+          image: cardContactImage,
+          country: 'Egypt Branch',
+          address: 'Al-Ansar St., building No.53 Dokki, Giza, Cairo, Egypt',
+          phone: '00202-33388970',
+          email: 'world@world-food.com',
+          addressLabel: 'Address',
+          phoneLabel: 'Phone',
+          emailLabel: 'Email',
+        },
+        {
+          image: cardContactImage,
+          country: 'South Africa Regional Headquarters',
+          address: 'Second Floor, St Davids Place, Parktown, Johannesburg, South Africa',
+          phone: '0027-114842289',
+          email: 'greenworld.africa@yahoo.com',
+          addressLabel: 'Address',
+          phoneLabel: 'Phone',
+          emailLabel: 'Email',
+        },
+        {
+          image: cardContactImage,
+          country: 'Indonesia Branch',
+          address: 'JL. DR. Muwardi 2 No. 9B-9C, Grogol, Jakarta Barat 11450',
+          phone: '0062-021-29512199',
+          email: 'greenworld_indonesia@world-food.com',
+          addressLabel: 'Address',
+          phoneLabel: 'Phone',
+          emailLabel: 'Email',
+        },
+        {
+          image: cardContactImage,
+          country: 'Pakistan Lahore Branch',
+          address: 'House No.68-A, Block C,Gulberb III, Lahore, Pakistan',
+          phone: '0092-4235772213',
+          email: 'greenworld_pakistan@world-food.com',
+          addressLabel: 'Address',
+          phoneLabel: 'Phone',
+          emailLabel: 'Email',
+        },
+        {
+          image: cardContactImage,
+          country: 'Canada Branch',
+          address: '250 Consumers Road, unit 213, North York ON, M2J 4V6',
+          phone: '(416)696-9858',
+          email: 'greenworld_canada@world-food.com',
+          addressLabel: 'Address',
+          phoneLabel: 'Phone',
+          emailLabel: 'Email',
+        },
+        {
+          image: cardContactImage,
+          country: 'Nigeria Lagos Branch',
+          address: 'No. 6B Adeyemo Alakija Street,GRA, Ikeja, Lagos State',
+          phone: '00234 9039385063',
+          email: 'greenworld_lagos@world-food.com',
+          addressLabel: 'Address',
+          phoneLabel: 'Phone',
+          emailLabel: 'Email',
+        }
+      ]
+    },
+    formSection: {
+      subtitle: 'Get in Touch',
+      title: 'Feel Free To Contact',
+      map: {
+        embedUrl: 'https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d11354.238910013898!2d117.200983!3d39.122125!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x35eeecccba5b8b9%3A0x6bbaefb5b5c90!2sTianjin%2C%20China!5e0!3m2!1sen!2sus!4v1!5m2!1sen!2sus',
+        title: 'Map',
+      },
+      form: {
+        ariaLabel: 'Contact form',
+        fields: [
+          { name: 'name', label: 'Your Name', placeholder: 'Your Name', type: 'text', row: 1, colSpan: 2 },
+          { name: 'email', label: 'Your Email', placeholder: 'Your Email', type: 'email', row: 2, colSpan: 1 },
+          { name: 'subject', label: 'Subject', placeholder: 'Subject', type: 'text', row: 2, colSpan: 1 },
+          { name: 'phone', label: 'Phone Number', placeholder: 'Phone Number', type: 'tel', row: 3, colSpan: 2 },
+          { name: 'message', label: 'Message', placeholder: 'Message', type: 'textarea', row: 4, colSpan: 2 },
+        ],
+        buttonText: 'Send',
+      },
+    },
+  }
+}
